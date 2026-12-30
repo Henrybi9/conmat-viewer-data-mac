@@ -1,20 +1,20 @@
 {
   "app_mac": {
-    "version": "1.2.361",
-    "tag": "mac-v1.2.361",
-    "notes": "",
+    "version": "1.2.363",
+    "tag": "mac-v1.2.363",
+    "notes": "VNboards 1.2.363",
     "assets": {
       "arm64": {
         "name": "VNboards_mac_arm64.zip",
-        "sha256": "74c9f92674d45a5127f1ede57548169efe154415388b0c1f9f6f908e0dae61f8",
-        "size": 120476241
+        "sha256": "84dc3b635a1e172e6aa0ee778ca7e4fd8423f6151b732341b9b21b3359513f0f",
+        "size": 120486444
       },
       "x86_64": {
         "name": "VNboards_mac_x86_64.zip",
-        "sha256": "9fb90a2ccb271c44028b5d70eb17189a9d9ccc92d524d40c881b09d3d1869fab",
-        "size": 153204609
+        "sha256": "d8b1a799af366ba7f28a0b1191410ed9442ddd745df5720bbd1e153b4b7cb315",
+        "size": 153213173
       }
     }
   },
-  "dang_luc": "2026-12-28 20:20:49 +1100"
+  "dang_luc": "2026-12-30 23:17:45 +1100"
 }
